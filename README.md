@@ -1,6 +1,6 @@
 # Glass — a liquid-glass AI sidebar for Windows and Mac
 
-Flick your mouse hard into the left or right edge of the screen and a sidebar made of real-time refracting glass springs out. Chat with Claude, Gemini, Groq, or any OpenAI-compatible model, and go fullscreen when you want more room.
+Flick your mouse hard into the left or right edge of the screen and a sidebar made of real-time refracting glass springs out. Chat with Claude, Gemini, grok, or any OpenAI-compatible model, and go fullscreen when you want more room.
 
 ---
 
@@ -20,7 +20,7 @@ Flick your mouse hard into the left or right edge of the screen and a sidebar ma
   |---|---|---|
   | Anthropic (Claude) | `sk-ant-…` | You type the model (default `claude-sonnet-5-5`) |
   | Google Gemini | `AIza…` | Loaded live from your account |
-  | Groq | `gsk_…` | Loaded live from your account |
+  | Grok | `gsk_…` | Loaded live from your account |
   | OpenAI-compatible | `sk-…` / other | You type the model and base URL (OpenAI, OpenRouter, a local server, …) |
 - **Easy key import.** Paste a key, or import it from a `.txt`, `.env`, `.json` or `.key` file. The app finds the key and picks the matching provider.
 - **Key stays private.** Your key is encrypted with Windows (DPAPI) and stored only on your PC.
@@ -51,7 +51,7 @@ If the build fails, the window stays open and shows the errors.
 1. Open the sidebar: flick to a screen edge, press **Ctrl+Alt+Space**, or click the tray orb.
 2. Click the **gear** icon (or the model chip in the text box).
 3. Under **AI provider**, paste your key, or click **Import from file…**.
-4. Pick a model. For Gemini and Groq, tap one from the list.
+4. Pick a model. For Gemini and grok, tap one from the list.
 5. Click **Save changes**.
 
 ---
